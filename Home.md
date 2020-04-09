@@ -1,1 +1,1 @@
-Le code source de nutspad est ancré de `( SOS.x )` pour repérer un élément ou une action sur l'arborescence du site. La valeure `.x` sera remplacée par le numéro du code à rechercher.
+Le code source de nutspad est [ancré de ( SOS.x )](https://github.com/nutspadcms/Nutspad-CMS/wiki/Ancres-(-SOS.x-)) pour repérer un élément ou une action sur l'arborescence du site. La valeure `.x` sera remplacée par le numéro du code à rechercher.
