@@ -1,1 +1,1 @@
-Welcome to the Nutspad-CMS wiki!
+Le code source de nutspad est ancré de `( SOS.x )` pour repérer un élément ou une action sur l'arborescence du site. La valeure `.x` sera remplacée par le numéro du code à rechercher.
