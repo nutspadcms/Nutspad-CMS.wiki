@@ -1,1 +1,1 @@
-Les lignes de codes de nutspad sont ancrées par ( SOS.x ) pour repérer rapidement un élément dans l'arborescence du code source. Remplacez ".x" par le numéro à rechercher.
+Le code source de nutspad est ancré de `( SOS.x )` pour repérer un élément ou une action sur l'arborescence du site. La valeure `.x` sera remplacée par le numéro du code à rechercher.
